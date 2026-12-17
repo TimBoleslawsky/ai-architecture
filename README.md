@@ -170,35 +170,3 @@ Each project follows the same layout so the arc42/C4/ADR story is comparable:
 ├── pyproject.toml        # uv-managed dependencies (+ uv.lock)
 └── README.md             # how to run end-to-end
 ```
-What happened
-
-In November 2022, Moffatt booked a flight after his grandmother's death. The chatbot told him he could get a partial refund under the bereavement policy if he applied within 90 days. law360 CBS News
-He later learned from Air Canada employees that retroactive applications weren't permitted. The tribunal also noted an inconsistency between the chatbot and the airline's own webpage. thesedonaconference
-The tribunal ordered Air Canada to pay a total of $812 CAD, including damages, prejudgment interest and fees. The damages were the difference between what he paid and a discounted bereavement fare. foxbusiness mondaq
-
-How the AI was integrated
-
-It was a customer-facing Q&A chatbot on the airline's website, i.e. workflow automation of support rather than analytics or a product. This is a different category from your Rolls-Royce classification.
-The architecture is not established. One commentary notes that Moffatt used it in 2022, before ChatGPT. The MIT AI Incident Database describes it as an LLM-based chatbot that fabricated the rules, but that is the database's characterization, not something the tribunal found. I'd treat "hallucination" as a plausible but unverified label. techhq airisk.mit.edu
-An Air Canada executive told the Globe and Mail that the initial AI investment was much higher than the cost of paying workers to handle simple queries (as relayed by Ars Technica via downes.ca). That is a useful data point for the business-case side. downes
-
-Failure modes
-
-Ungrounded or inconsistent answers. The bot's answer contradicted the airline's own policy page. The tribunal found Air Canada did not take reasonable care to ensure its chatbot was accurate. thesedonaconference
-No accountability design. Air Canada argued, in effect, that the chatbot was a separate legal entity responsible for its own actions. The tribunal rejected this: the chatbot is just part of the website. Air Canada owed a duty of care and could not separate itself from the chatbot. skift americanbar
-Missing escalation or verification. The tribunal expected users to cross-check pages themselves, and it rejected that expectation: Moffatt couldn't be expected to know which section of the webpage was accurate and which wasn't. law360
-
-Outcome
-
-The immediate cost was tiny, but the precedent mattered: companies remain liable for what their AI tools say, although the authors note it is a tribunal decision, not a court ruling. americanbar
-Air Canada reportedly removed the chatbot soon afterwards but still uses other AI tools for customer service. Sources mostly say it "appeared" to be disabled, so I'd phrase it cautiously. san
-
-Sources for your list
-
-The decision itself: Moffatt v. Air Canada, 2024 BCCRT 149 (copy on the Sedona Conference site)
-Business Law Today (ABA), Feb 2024
-McCarthy Tétrault / Barry Sookman analysis
-Ars Technica (via downes.ca) for the executive's cost remarks
-MIT AI Incident Database, entry 639
-
-Do you want me to pull the primary decision (paragraphs 27-32 on liability) for a closer read of the reasoning?
